@@ -20,7 +20,7 @@ function App() {
         <Route path={RouteNames.VOZILA_PROMJENA}  element={<VoziloPromjena />} />
       </Routes>
       <hr />
-      &copy; {IME_APLIKACIJE} | Ivan Blešić
+      &copy; {IME_APLIKACIJE} | Ivan Blešć
     </Container>
   )
 }
