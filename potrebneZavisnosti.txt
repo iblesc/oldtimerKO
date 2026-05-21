@@ -1,0 +1,12 @@
+U terminalu iz root direktorija projekta pokrenuti:
+
+npm install
+
+Pokretanje razvojnog servera:
+
+npm run dev
+
+Aplikacija je dostupna na http://localhost:5173
+
+NAPOMENA: U /public/ folder dodati sliku oldtimer.png
+(koristiti screenshotiranu sliku starih automobila)
